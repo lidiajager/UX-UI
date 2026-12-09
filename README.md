@@ -47,20 +47,20 @@ O wireframe foi estruturado aplicando princípios fundamentais de UX/UI para red
 ---
 ## 🖼️ Telas do Wireframe
 
-### Tela 1 — Visão Geral (Hero)
-![Tela 1](./pag1.jpg)
+### Tela 1 — Início / Hero
+![Início / Hero](./pag1.jpg)
 
-### Tela 2 — Sobre e Formação
-![Tela 2](./pag2.jpg)
+### Tela 2 — Projetos em Destaque
+![Projetos em Destaque](./pag2.jpg)
 
-### Tela 3 — Competências
-![Tela 3](./pag3.jpg)
+### Tela 3 — Sobre e Abordagem
+![Sobre e Abordagem](./pag3.jpg)
 
-### Tela 4 — Projetos Acadêmicos
-![Tela 4](./pag4.jpg)
+### Tela 4 — Formação, Áreas de Atuação e Competências
+![Formação, Áreas de Atuação e Competências](./pag4.jpg)
 
-### Tela 5 — Contato e Feedback
-![Tela 5](./pag5.jpg)
+### Tela 5 — Contato
+![Contato](./pag5.jpg)
 ---
 
 ## 🛠️ Ferramentas Utilizadas
