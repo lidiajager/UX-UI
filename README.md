@@ -45,22 +45,20 @@ O wireframe foi estruturado aplicando princípios fundamentais de UX/UI para red
 5. **Contato:** Canais diretos e formulário funcional com estado de feedback.
 
 ---
+### Tela 1 — Visão Geral (Hero)
+![Tela 1](./images/pg1.jpg)
 
-## 🖼️ Telas do Wireframe
+### Tela 2 — Sobre e Formação
+![Tela 2](./images/pg2.jpg)
 
-> *Nota: Adicione as capturas de tela do seu projeto na pasta `/images` do repositório.*
+### Tela 3 — Competências
+![Tela 3](./images/pg3.jpg)
 
-### Visão Geral (Hero & Sobre)
-![Hero e Apresentação](./images/01-hero-apresentacao.png)
+### Tela 4 — Projetos Acadêmicos
+![Tela 4](./images/pg4.jpg)
 
-### Formação e Competências
-![Formação e Competências](./images/02-formacao-competencias.png)
-
-### Projetos Acadêmicos
-![Projetos](./images/03-projetos.png)
-
-### Contato e Estado de Feedback
-![Contato](./images/04-contato-feedback.png)
+### Tela 5 — Contato e Feedback
+![Tela 5](./images/pg5.jpg)
 
 ---
 
